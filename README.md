@@ -1,26 +1,27 @@
 # Cryptark
 
-**Founder & Builder @ [Shinsekai](https://www.shinsekai.cl)** — IA para industrias reales.
-Full-stack + applied AI, desde el norte de Chile. React · Next.js · TypeScript · Python · Go.
+Founder & Builder @ **[Shinsekai](https://www.shinsekai.cl)** — IA para industrias reales.
+Full-stack + applied AI, desde el norte de Chile.
 
-### Currently
-- Building AI products for real industries at **Shinsekai**
-- Data & ML platforms on Databricks
-- Real-time creative 3D with Three.js WebGPU + TSL shaders
+## Products
 
-### Stack
-**Web** — React 19 · Next.js 15 · TypeScript · Tailwind · Zustand · Zod
-**Backend / Data** — Python · Django · Node · Go · PostgreSQL · Databricks
-**AI** — Vercel AI SDK · RAG · agent orchestration
+Shipping AI products for real industries:
 
-### Selected open code
-- **[creative-3d-harness](https://github.com/Ark4-noid/creative-3d-harness)** — WebGPU + TSL node-shader playground for real-time effects
-- **[voicetotext](https://github.com/Ark4-noid/voicetotext)** — full-stack speech-to-text (Django + Whisper + Gemini)
+- **[UPP](https://www.uppchile.cl)** — AI inventory tracking: OCR invoice capture, stock auditing, and receipt-vs-purchase-order validation.
+- **[Inspectron](https://www.inspectron.cl)** — Computer-vision inspection platform for electrical safety & regulatory compliance (web · iOS · Android).
+- **[FlowAI](https://flowai.cl)** — AI agent that manages mining quotations on WhatsApp, with auditable, source-cited reasoning.
+
+## Open code
+
+- **[creative-3d-harness](https://github.com/Ark4-noid/creative-3d-harness)** — WebGPU + TSL node-shader components for real-time effects
 - **[async-scraper](https://github.com/Ark4-noid/async-scraper)** — concurrent web scraper in Go, Dockerized with Postgres
 - **[saas-factory](https://github.com/Ark4-noid/saas-factory)** — modular Turborepo SaaS monorepo
+- **[voicetotext](https://github.com/Ark4-noid/voicetotext)** — speech-to-text (Django + Whisper + Gemini)
 
-### Elsewhere
-- Portfolio & casos de éxito → **[shinsekai.cl](https://www.shinsekai.cl)**
-- contacto@shinsekai.cl
+## Stack
 
-<!-- profile -->
+React 19 · Next.js 15 · TypeScript · Python · Go · Databricks · Vercel AI SDK
+
+## Contact
+
+[shinsekai.cl](https://www.shinsekai.cl) · contacto@shinsekai.cl
