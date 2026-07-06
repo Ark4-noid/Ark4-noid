@@ -1,4 +1,4 @@
-# Daniel
+# Cryptark
 
 **Founder & Builder @ [Shinsekai](https://www.shinsekai.cl)** — IA para industrias reales.
 Full-stack + applied AI, desde el norte de Chile. React · Next.js · TypeScript · Python · Go.
