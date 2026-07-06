@@ -22,3 +22,5 @@ Full-stack + applied AI, desde el norte de Chile. React · Next.js · TypeScript
 ### 📫 Elsewhere
 - 🌐 Portfolio & casos de éxito → **[shinsekai.cl](https://www.shinsekai.cl)**
 - ✉️ contacto@shinsekai.cl
+
+<!-- profile -->
