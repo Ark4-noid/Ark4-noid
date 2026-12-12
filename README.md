@@ -13,6 +13,7 @@ Shipping AI products for real industries:
 
 ## Open code
 
+- **[reclamo-listo](https://github.com/Ark4-noid/reclamo-listo)** — seven AI agents that turn a photo of a receipt, boarding pass or bank statement into a ready-to-approve consumer complaint, with the law, the deadline and the letter. Built for **[Deskathon 2026](https://deskathon.deska.dev/equipos/shinsekai)** · [live demo](https://reclamo-listo-omega.vercel.app)
 - **[creative-3d-harness](https://github.com/Ark4-noid/creative-3d-harness)** — WebGPU + TSL node-shader components for real-time effects
 - **[async-scraper](https://github.com/Ark4-noid/async-scraper)** — concurrent web scraper in Go, Dockerized with Postgres
 - **[saas-factory](https://github.com/Ark4-noid/saas-factory)** — modular Turborepo SaaS monorepo
@@ -20,7 +21,7 @@ Shipping AI products for real industries:
 
 ## Stack
 
-React 19 · Next.js 15 · TypeScript · Python · Go · Databricks · Vercel AI SDK
+React 19 · Next.js 15 · TypeScript · Python · Go · Databricks · Vercel AI SDK · Claude
 
 ## Contact
 
