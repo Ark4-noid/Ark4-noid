@@ -16,7 +16,7 @@ Founder & builder at **[Shinsekai](https://www.shinsekai.cl)**: AI for real indu
 - **[Between States](https://danielsuares.com/work/between-states/)** — an interactive exhibition: six studies in motion and a seventh drawn by your visit. Three.js · GLSL · Canvas 2D.
 - **[Undertow](https://danielsuares.com/lab/undertow/)** — mould a surface in motion and keep one fold as a print.
 - **[Line Break](https://danielsuares.com/lab/line-break/)** — turn mirrors to guide a beam through every ring. Six boards, touch or keyboard.
-- **[Near / Far](https://danielsuares.com/lab/near-far/)** — blend two sentences and see the nearest by meaning, with a multilingual MiniLM model running in the page.
+- **[Near / Far](https://danielsuares.com/lab/near-far/)** — blend two sentences and see the nearest by meaning, with vectors from a multilingual MiniLM model.
 
 ## Open code
 
@@ -28,7 +28,11 @@ Founder & builder at **[Shinsekai](https://www.shinsekai.cl)**: AI for real indu
 
 ## Stack
 
-React 19 · Next.js 15 · TypeScript · Three.js · Python · Go · Databricks · Vercel AI SDK · Claude
+- **Web:** TypeScript · React 19 · Next.js 15/16 · Tailwind 4 · Zod 4 · Zustand 5
+- **Creative:** Three.js · GLSL / TSL · GSAP · Canvas 2D
+- **AI:** Vercel AI SDK 5 · Claude · embeddings (MiniLM, ONNX)
+- **Backend & data:** Node.js · Python · Go · PostgreSQL · Sanity · Databricks
+- **Quality & deploy:** Playwright · Vitest · Vercel
 
 ## Contact
 
