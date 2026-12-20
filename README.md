@@ -28,11 +28,14 @@ Founder & builder at **[Shinsekai](https://www.shinsekai.cl)**: AI for real indu
 
 ## Stack
 
-- **Web:** TypeScript · React 19 · Next.js 15/16 · Tailwind 4 · Zod 4 · Zustand 5
-- **Creative:** Three.js · GLSL / TSL · GSAP · Canvas 2D
-- **AI:** Vercel AI SDK 5 · Claude · embeddings (MiniLM, ONNX)
-- **Backend & data:** Node.js · Python · Go · PostgreSQL · Sanity · Databricks
-- **Quality & deploy:** Playwright · Vitest · Vercel
+- **Languages:** TypeScript · JavaScript · Python · Go · SQL
+- **Web & mobile:** React 19 · Next.js 15/16 · React Native + Expo · Tailwind 4 · Zod 4 · Zustand 5 · Framer Motion
+- **Backend:** Node.js · NestJS · Express · Fastify · FastAPI · Django · Stripe · Transbank Webpay
+- **Creative:** Three.js · React Three Fiber · GLSL / TSL · GSAP · Lenis · Canvas 2D · D3 · Remotion
+- **AI:** Vercel AI SDK 5 · Claude · OpenAI · Gemini · LangChain / LangGraph · MCP · Whisper · embeddings (MiniLM, ONNX)
+- **Data:** PostgreSQL · Prisma · MongoDB · Supabase · Redis · Neo4j · pandas · Databricks · Sanity
+- **Cloud & ops:** Google Cloud Run · Terraform · Docker · Vercel · AWS S3
+- **Quality:** Playwright · Vitest · Jest · pytest
 
 ## Contact
 
